@@ -1,7 +1,7 @@
 # Leitor de comprovantes para reembolso
 
 Protótipo de aplicação interativa multimodal (Trabalho Orientado · Desenvolvimento de Aplicações Interativas com
-LLMs Multimodais · PUC Minas). Autor: Nycolas Gabriel Ribeiro de Luna (Matrícula: 220026).
+LLMs Multimodais · PUC Minas). Autores: Nycolas Gabriel Ribeiro de Luna (Matrícula: 220026) e João Guilherme Simionato de Moura.
 
 O colaborador fotografa o cupom fiscal ou recibo de uma despesa. Um LLM com visão lê **emitente, data, valor total,
 itens e categoria** (JSON validado com Pydantic). Regras em Python aplicam a política de reembolso e dizem se o pedido
