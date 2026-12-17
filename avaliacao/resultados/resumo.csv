@@ -1,0 +1,6 @@
+rotulo,prompt,modelo,lado_px,casos,acerto_emitente,acerto_data,acerto_valor_total,acerto_categoria,acerto_status,acuracia_campos,inventou_no_ilegivel,tok_entrada_medio,tok_saida_medio,latencia_media_s,custo_total_usd
+reembolso_v1__gemini-2.5-flash,reembolso_v1,gemini-2.5-flash,1024,14,1.0,1.0,1.0,1.0,1.0,1.0,0,1177,119,1.72,0.009113
+reembolso_v2__gemini-2.5-flash,reembolso_v2,gemini-2.5-flash,1024,14,1.0,1.0,1.0,1.0,1.0,1.0,0,1448,122,1.46,0.010357
+reembolso_v2__gemini-2.5-flash-lite,reembolso_v2,gemini-2.5-flash-lite,1024,14,1.0,1.0,1.0,1.0,1.0,1.0,0,619,120,1.82,0.001537
+reembolso_v1__gemini-2.5-flash__320px,reembolso_v1,gemini-2.5-flash,320,14,1.0,1.0,1.0,1.0,1.0,1.0,0,1177,119,1.7,0.009113
+reembolso_v2__gemini-2.5-flash__320px,reembolso_v2,gemini-2.5-flash,320,14,1.0,1.0,1.0,1.0,1.0,1.0,0,1448,121,1.45,0.010307

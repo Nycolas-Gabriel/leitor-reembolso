@@ -1,0 +1,15 @@
+<p>Mesmo com 320 px, <b>v1 e v2 acertaram os 14 casos</b> no gemini-2.5-flash. A cota diária do flash-lite tinha
+acabado, então esse teste ficou só no flash. Duas conclusões honestas:</p>
+<ul>
+<li><b>O conjunto sintético é fácil demais para separar os prompts.</b> As letras são digitais e limpas, e até a versão
+borrada ou manuscrita é mais legível que uma foto real de celular. A escolha da v2 se apoia no que ela protege
+(injeção, null no ilegível, definição de categorias), não em ganho medido. Medir isso exige comprovantes reais
+anonimizados (seção 8).</li>
+<li><b>No Gemini, reduzir a imagem não reduz o custo.</b> A imagem enviada caiu de cerca de 80 KB para 23 KB, mas os tokens
+de entrada ficaram iguais (1.177 no v1 e cerca de 1.450 no v2), porque o provedor cobra uma quantidade fixa de tokens por
+imagem. A alavanca de custo aqui é o modelo (o lite usa 619 tokens e tem preço por token menor), não a resolução.
+O material da disciplina sugere reduzir a imagem para gastar menos tokens ("menos pixels, menos tokens"). Com o Gemini, isso
+não se confirmou: a regra depende do provedor e precisa ser medida.</li>
+</ul>
+<p>Os outros números: a v2 custa cerca de 270 tokens a mais por leitura que a v1 (o prompt é maior), e a latência
+média ficou entre 1,4 e 1,9 s em todas as configurações.</p>
